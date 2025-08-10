@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Navbar */
+header {
+    background: #333;
+    padding: 1rem 0;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: auto;
+    color: white;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+}
+nav ul li {
+    margin-left: 20px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+.logo {
+    font-size: 1.5rem;
+}
+
+/* Hero Section */
+#hero {
+    background: url('https://images.unsplash.com/photo-1503264116251-35a269479413') no-repeat center/cover;
+    height: 100vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero-content {
+    text-align: center;
+}
+.hero-content h2 span {
+    color: #00bcd4;
+}
+.hero-content button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    background: #00bcd4;
+    color: white;
+    cursor: pointer;
+}
+
+/* Section Styles */
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+.skills-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.skills-list span {
+    background: #eee;
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 20px;
+}
+.project-card {
+    background: #f4f4f4;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 500px;
+    border-radius: 5px;
+}
+
+/* Contact Form */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+}
+form input, form textarea {
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+form button {
+    background: #00bcd4;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
